@@ -1,0 +1,9 @@
+[project]
+name = "robyn-docker"
+version = "0.1.0"
+description = "A fast, Rust-based Python web framework containerized with Docker"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "robyn",
+]
